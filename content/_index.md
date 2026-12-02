@@ -28,7 +28,7 @@ I was a postdoc at
 [Virginia Tech](https://vt.edu/)
 ([Department of Mathematics](https://math.vt.edu/)),
 and a postdoc and a PhD student at
-[MPI Magdeburg](https://www.mpi-magdeburg.mpg.de/2316/en)
+[MPI Magdeburg](https://www.mpi-magdeburg.mpg.de/en)
 ([CSC group](https://www.mpi-magdeburg.mpg.de/csc)).
 My research is in the area of
 [model order reduction](https://modelreduction.org),
