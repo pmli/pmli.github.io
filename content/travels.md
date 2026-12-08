@@ -9,6 +9,9 @@ toc: true
 
 ### 2026
 
+- [**Frontiers of Uncertainty Quantification (FrontUQ 2026)**](https://www.events.tum.de/frontend/index.php?folder_id=1735)
+    - December 1-4, Munich, Germany
+    - *pyMOR: Do MOR with Python*
 - [**Model Reduction and Surrogate Modeling (MORe 2026)**](https://more2026.sciencesconf.org/)
     - November 2-6, Milan, Italy
     - *Optimization over Rational Functions of Bounded Degree*
